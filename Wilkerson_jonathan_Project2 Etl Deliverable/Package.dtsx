@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="10/3/2025 4:58:19 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="WILKTOPIA5678"
+  DTS:CreatorName="WILKTOPIA5678\capti"
+  DTS:DTSID="{D210F521-4085-4771-B735-D044DA978138}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5685.2"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionGUID="{7D18D3E1-91D3-4004-9E6A-53A199C3F01B}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables />
+</DTS:Executable>
